@@ -1,0 +1,26 @@
+# Local build/output files
+*.exe
+*.obj
+*.com
+*.lst
+*.map
+
+# Assignment packages and documents
+*.zip
+*.rar
+*.7z
+*.docx
+*.pdf
+
+# Local screenshots/debug material
+debug/
+*.jpg
+*.jpeg
+*.png
+
+# Editor/OS files
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
